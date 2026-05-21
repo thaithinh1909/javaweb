@@ -1,0 +1,59 @@
+.root {
+    -fx-background-color: #f0f2f5;
+}
+
+.title-label {
+    -fx-text-fill: #0084ff;
+    -fx-font-weight: bold;
+}
+
+.connect-button {
+    -fx-background-color: #0084ff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.send-button {
+    -fx-background-color: #00cc00;
+    -fx-text-fill: white;
+}
+
+.file-button, .stego-button {
+    -fx-background-color: #555555;
+    -fx-text-fill: white;
+}
+
+.message-scroll {
+    -fx-background-color: transparent;
+}
+
+.message-field {
+    -fx-background-color: white;
+    -fx-border-color: #cccccc;
+    -fx-border-radius: 5;
+    -fx-padding: 5;
+}
+
+.message-box {
+    -fx-padding: 8;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #e0e0e0;
+    -fx-border-width: 1;
+}
+
+.message-box-sent {
+    -fx-background-color: #0084ff;
+    -fx-text-fill: white;
+}
+
+.list-view .list-cell {
+    -fx-padding: 5;
+    -fx-font-size: 14;
+}
+
+.list-view .list-cell:selected {
+    -fx-background-color: #0084ff;
+    -fx-text-fill: white;
+}
